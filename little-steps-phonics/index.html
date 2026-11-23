@@ -1,0 +1,296 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#5f3bdb"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Little Steps"><title>Little Steps • Phonics Sound Library</title><style>
+:root{--purple:#5f3bdb;--purple2:#754be9;--ink:#292141;--muted:#7f7894;--yellow:#ffcf45;--cream:#fffaf1;--page:#f7f4ff;--line:#ebe7fa;--shadow:0 10px 20px rgba(55,35,112,.1)}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}html,body{margin:0;min-height:100%;font-family:ui-rounded,'Trebuchet MS',-apple-system,BlinkMacSystemFont,'Arial Rounded MT Bold',sans-serif;background:#e8e2ff;color:var(--ink)}button,input{font:inherit}button{cursor:pointer;border:0;color:inherit}button:focus-visible,input:focus-visible{outline:3px solid #e3a530;outline-offset:3px}#app{width:100%;max-width:480px;margin:0 auto;min-height:100dvh;padding-bottom:104px;background:var(--page);position:relative;overflow:hidden}.top{padding:22px 21px 6px;display:flex;align-items:center;justify-content:space-between}.brandmark{background:#ffde48;color:#47267a;font-size:13px;font-weight:1000;padding:9px 12px;border-radius:13px;transform:rotate(-3deg);box-shadow:0 5px 0 #f2ba2d;letter-spacing:.4px}.tinytitle{font-size:11px;font-weight:850;color:#806fa8}.brandline{display:flex;align-items:center;gap:12px}.brandmain{font-size:17px;font-weight:1000;line-height:1.35}.iconbutton{font-size:19px;border-radius:13px;background:#fff;padding:10px;box-shadow:0 3px 0 #e6e0f6}.homehero{margin:15px 18px 4px;min-height:199px;padding:21px 21px;border-radius:30px;overflow:hidden;position:relative;background:radial-gradient(circle at 90% 12%,#976bf5,#6b42df 65%,#5130b8);color:#fff;box-shadow:0 9px 0 #ded3fb}.homehero .heroeyebrow{font-weight:1000;font-size:11px;letter-spacing:1px;color:#ffdf66}.homehero h1{font-size:29px;line-height:1.17;letter-spacing:-.5px;margin:11px 0 8px;max-width:210px}.homehero p{font-size:12px;line-height:1.6;font-weight:650;color:#f5efff;max-width:210px;margin:0}.heroletter{position:absolute;right:22px;top:34px;width:120px;height:120px;border-radius:40px;background:#fd4fbc;border:5px solid #fff9;transform:rotate(8deg);display:grid;place-items:center;font-size:111px;font-weight:1000;line-height:1;text-shadow:0 5px 0 #c4368c;box-shadow:0 10px 0 #40168b;animation:bob 3.4s ease-in-out infinite}.heroletter::before{content:'';position:absolute;top:37px;left:39px;width:9px;height:12px;border-radius:100%;background:#221332;box-shadow:28px 0 #221332}.heroletter::after{content:'';position:absolute;top:57px;left:43px;width:27px;height:10px;border-radius:0 0 25px 25px;border-bottom:4px solid #44245b}.herostar{position:absolute;color:#ffdb50;font-size:28px;top:19px;right:150px}.herofoot{display:flex;align-items:center;gap:5px;font-size:10px;font-weight:800;margin-top:22px;color:#f5eeff}.dot{display:inline-block;width:7px;height:7px;background:#98f4ad;border-radius:50%}.tabs{padding:14px 18px 9px;display:grid;grid-template-columns:repeat(3,1fr);gap:7px}.tab{background:#fff;border-radius:15px;min-height:60px;box-shadow:0 4px 0 #e3dff0;padding:11px 5px 8px;font-size:14px;font-weight:1000;color:#777087;line-height:1.2}.tab span{font-size:10px;display:block;margin-top:5px;opacity:.75}.tab.active{background:#6040d4;box-shadow:0 5px 0 #4024ad;color:#fff;transform:translateY(-1px)}.section{padding:17px 19px 3px}.section h2{font-size:20px;letter-spacing:-.4px;margin:0 0 5px}.micro{font-size:12px;color:#78728c;line-height:1.65}.searchwrap{margin:16px 19px 0}.search{padding:14px 16px;background:white;border:2px solid #eeeafb;border-radius:18px;width:100%;color:#403458;outline:none}.featuregrid{padding:12px 18px;display:grid;gap:12px}.vowel{display:flex;align-items:center;text-align:left;gap:16px;background:#fff;border:2px solid #f0ebf8;border-radius:23px;min-height:118px;padding:14px 13px;box-shadow:0 6px 0 #eae5f5}.kidletter{height:88px;width:90px;flex:none;position:relative;border-radius:25px;background:var(--letter-bg,#ff88b0);display:flex;align-items:center;justify-content:center;color:#fff;font-size:77px;font-weight:1000;line-height:1;text-shadow:0 3px 0 #0002;box-shadow:inset 0 -7px 0 #0001}.kidletter:before{content:'';position:absolute;top:28px;right:21px;height:8px;width:7px;border-radius:50%;background:#251436;box-shadow:-21px 0 #251436}.kidletter:after{content:'';position:absolute;top:46px;right:24px;height:7px;width:18px;border-bottom:3px solid #2e1a44;border-radius:0 0 20px 20px}.vowel .vtitle{font-size:19px;letter-spacing:.2px;font-weight:1000}.vowel .vsubtitle{font-size:11px;color:#8e85a1;margin-top:4px}.pills{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.pill{padding:6px 9px;border-radius:99px;font-size:11px;background:#f0ebff;color:#5c40be;font-weight:850}.pill.short{background:#ffeac0;color:#a06308}.pill.long{background:#e4fbef;color:#16845d}.arrow{font-size:25px;color:#c9c1e2;margin-left:auto}.congrid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;padding:13px 18px}.squareletter{height:94px;background:#fff;border:2px solid #eae6f5;border-radius:20px;box-shadow:0 5px 0 #e7e2f3;display:flex;align-items:center;flex-direction:column;justify-content:center}.squareletter strong{font-size:47px;color:var(--letter-bg);line-height:1.05;font-weight:1000}.squareletter small{font-size:11px;color:#867e98;margin-top:4px}.comboFilters{display:flex;gap:6px;overflow:auto;padding:12px 18px;scrollbar-width:none}.comboFilters::-webkit-scrollbar{display:none}.filter{white-space:nowrap;background:#fff;box-shadow:0 3px 0 #e8e1f5;padding:10px 12px;border-radius:13px;font-size:12px;font-weight:900;color:#8a7db0}.filter.active{background:#ffcb43;color:#533b70;box-shadow:0 3px 0 #e4a521}.combos{padding:4px 18px 12px;display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.combocard{background:#fff;border:2px solid #eeebf6;border-radius:19px;min-height:94px;box-shadow:0 5px 0 #e6e0f0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;padding:10px 4px}.combocard strong{font-size:27px;color:#5633c6}.combocard small{font-size:11px;color:#887fa0}.back{display:inline-flex;align-items:center;gap:6px;margin:13px 19px 0;padding:10px 13px;border-radius:13px;background:white;color:#6451ae;font-weight:950;font-size:13px;box-shadow:0 3px 0 #e6dff0}.letterhero{margin:15px 19px 7px;padding:24px 17px;border-radius:29px;background:linear-gradient(135deg,#5e38ca,#936bea);color:#fff;display:flex;align-items:center;gap:18px}.letterhero .huge{font-size:88px;line-height:1;font-weight:1000;background:#ffcf49;color:#5732af;padding:4px 20px;border-radius:21px;box-shadow:0 6px 0 #e0a929}.letterhero h2{font-size:20px;margin:0 0 7px}.letterhero p{font-size:12px;line-height:1.5;margin:0;color:#eee6ff}.soundlist{padding:11px 18px;display:grid;gap:11px}.srow{background:white;border:2px solid #efebf8;border-radius:22px;padding:14px 16px;display:flex;gap:13px;align-items:center;text-align:left;box-shadow:0 5px 0 #e9e4f3}.srow .sipa{width:87px;flex:none;min-height:71px;display:grid;place-items:center;padding:6px;background:#ffedc3;border-radius:17px;color:#854b18;font-size:24px;font-weight:950}.srow strong{font-size:16px;display:block}.srow .samples{font-size:12px;color:#817b8e;margin-top:4px;line-height:1.4}.rowtype{font-size:10px;color:#9a76b3;font-weight:900;margin-top:5px}.pagebox{margin:13px 18px 9px;padding:18px;background:white;border-radius:24px;border:1px solid #eeeaf8;box-shadow:var(--shadow)}.soundbig{display:grid;grid-template-columns:110px 1fr;gap:16px;align-items:center}.soundbig .ipa{background:#5c38d2;color:white;min-height:103px;border-radius:24px;display:grid;place-items:center;font-size:29px;font-weight:1000;word-break:break-word}.soundbig h2{margin:0;font-size:20px}.soundbig p{font-size:12px;line-height:1.6;color:#7d7390;margin:7px 0}.btn{background:#5e40db;color:white;padding:14px 17px;font-weight:1000;border-radius:16px;box-shadow:0 5px 0 #4023af;font-size:14px}.btn:active{transform:translateY(4px);box-shadow:none}.btn.secondary{background:#ffcd46;color:#493177;box-shadow:0 5px 0 #e4a929}.btn.ghost{background:#f1ecff;color:#6040d4;box-shadow:0 4px 0 #e5dbff}.btn.full{width:100%}.soundnotice{font-size:11px;color:#8c819e;line-height:1.55;margin-top:14px;background:#f7f3ff;border-radius:12px;padding:11px}.wordgrid{padding:13px 18px;display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.wordtile{display:block;background:white;border:2px solid #efebf8;border-radius:23px;box-shadow:0 6px 0 #e8e1f5;padding:8px 8px 14px;text-align:center}.wordimage{background:linear-gradient(135deg,#ffe7f0,#e7f2ff);font-size:67px;height:115px;display:grid;place-items:center;border-radius:18px;margin-bottom:10px}.wordtile strong{font-size:21px;letter-spacing:.3px}.wordtile span{font-size:11px;color:#8c83a0;display:block}.word-hero-image{height:238px;background:linear-gradient(135deg,#dcf3ff,#ffe8d1);display:grid;place-items:center;border-radius:25px;font-size:130px;box-shadow:inset 0 -7px 0 #0000000b}.wordtitle{text-align:center;margin:14px 0 3px;font-size:42px;font-weight:1000;letter-spacing:-1px}.wordcn{text-align:center;color:#8c8297;font-size:13px}.progresssteps{display:flex;justify-content:space-between;gap:7px;margin:20px 0 12px;flex-wrap:wrap}.phonemtile{flex:1;min-width:56px;background:#efe8ff;border:2px solid #e0d5fa;padding:12px 5px;border-radius:17px;text-align:center}.phonemtile strong{font-size:23px;display:block;color:#5a38c1}.phonemtile span{font-size:12px;color:#9486ab}.phonemtile.chosen{background:#fff0c8;border-color:#f3c451;box-shadow:0 4px 0 #edcb7c}.phonemtile.silent{opacity:.55}.wordaction{display:grid;grid-template-columns:1fr 1fr;gap:8px}.blendingguide{margin-top:14px;border-radius:15px;background:#fff5db;padding:13px;font-size:12px;line-height:1.7;color:#6e5486}.routehint{display:flex;gap:8px;flex-wrap:wrap;margin-top:11px}.routehint span{border-radius:99px;padding:6px 9px;background:#edf9f5;color:#218668;font-size:11px;font-weight:900}.storycard{display:flex;gap:13px;align-items:center;text-align:left;background:#fff;border:2px solid #ede8f8;margin:8px 18px;border-radius:19px;padding:11px 13px;box-shadow:0 4px 0 #e9e2f4;width:calc(100% - 36px)}.storycard .emoji{display:grid;place-items:center;width:54px;height:54px;background:#e9f6ff;border-radius:14px;font-size:29px}.storycard strong{font-size:14px;display:block}.storycard small{font-size:11px;color:#8a82a0;display:block;line-height:1.4;margin-top:4px}.storyreading{margin:17px 0 0;display:grid;gap:9px}.storyline{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:13px;background:#fcfbff;border:2px solid #efebf5;border-radius:15px;text-align:left;font-size:18px;font-weight:800;line-height:1.5}.storyline.active{border-color:#b4a3fc;background:#f1eaff}.storyline span.speaker{flex:none;color:#7047d8;font-size:18px}.hl{color:#753fd1;background:#f7e4ff;border-radius:5px;padding:0 2px}.fineprint{color:#92899f;font-size:11px;line-height:1.7;margin-top:15px}.storybuttons{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:18px}.field{width:100%;border:2px solid #e6ddf1;border-radius:14px;background:#faf8ff;padding:11px;margin-top:5px}.quizChoices{padding:12px 18px;display:grid;gap:10px}.answer{background:white;border:2px solid #e8e2f5;border-radius:17px;display:flex;align-items:center;gap:14px;padding:11px 15px;font-size:19px;font-weight:1000;text-align:left}.answer .emoji{font-size:38px}.answer.right{background:#e1ffea;border-color:#65c891}.answer.wrong{background:#ffe6e8;border-color:#fa8293}.hint{font-size:12px;color:#7b7192;line-height:1.7;margin:12px 20px}.bottom{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:min(100%,480px);background:#fffdfded;border-top:1px solid #efe9fa;backdrop-filter:blur(18px);padding:9px 6px max(9px,env(safe-area-inset-bottom));display:grid;grid-template-columns:repeat(4,1fr);z-index:90}.navbutton{background:transparent;min-width:0;padding:4px;color:#8f85a6}.navbutton strong{font-size:19px;display:block}.navbutton small{display:block;font-size:10px;font-weight:800;margin-top:4px}.navbutton.active{color:#5f39d5;background:#f1eaff;border-radius:13px}.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:99px;background:#36265c;color:#fff;z-index:150;border-radius:14px;padding:12px 17px;max-width:340px;font-size:12px;box-shadow:0 5px 20px #1c19425c;display:none;text-align:center}.mutedbox{background:#f1edfc;padding:14px;border-radius:14px;color:#786d9d;font-size:12px;line-height:1.6;margin:15px 18px}@keyframes bob{0%,100%{transform:rotate(8deg) translateY(0)}50%{transform:rotate(4deg) translateY(5px)}}@media(min-width:650px){body{padding:20px 0}#app{border-radius:28px;box-shadow:0 30px 100px #45309d50}}@media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
+</style><style id="ls-v03-extra">
+.wordaction{display:flex;gap:10px;flex-wrap:wrap}.wordaction .btn{flex:1 1 42%;min-width:0}.btn.blend{background:#e8dafe;color:#40268e;box-shadow:0 4px 0 #cebbf7}.audioexplain{background:#f0fff6;border:1.5px solid #d2f4dd;border-radius:16px;margin:12px 0 0;padding:12px 14px;color:#38654c;line-height:1.6;font-size:12px}.word-hero-image{font-size:96px}.phonemtile{touch-action:manipulation}.soundbig .ipa{font-size:50px}.soundnotice{font-size:11px}
+@media(max-width:385px){.wordaction .btn{flex:1 1 100%}.homehero .heroletter{right:10px;transform:scale(.9) rotate(8deg)}}
+</style></head><body><main id="app"></main><script>const WORD={};
+function w(id,emoji,cn,phonemes,src='拓展例词'){WORD[id]={id,emoji,cn,parts:phonemes.map(p=>{let a=p.split('|');return {letters:a[0],ipa:a[1]||'',silent:!a[1]};}),src}}
+const B='Go Phonics 2';
+// Whole word chunks are shown in IPA. Single isolated phoneme audio is NOT synthesized from letter names.
+w('cat','🐱','猫',['c|/k/','a|/æ/','t|/t/'],B);w('hat','🎩','帽子',['h|/h/','a|/æ/','t|/t/'],B);w('rat','🐭','老鼠',['r|/r/','a|/æ/','t|/t/'],B);w('mat','🟩','垫子',['m|/m/','a|/æ/','t|/t/'],B);w('bag','🎒','书包',['b|/b/','a|/æ/','g|/ɡ/'],B);w('jam','🍓','果酱',['j|/dʒ/','a|/æ/','m|/m/'],B);w('ham','🥓','火腿',['h|/h/','a|/æ/','m|/m/'],B);w('pan','🍳','平底锅',['p|/p/','a|/æ/','n|/n/'],B);w('man','🧑','男人',['m|/m/','a|/æ/','n|/n/'],B);w('cap','🧢','帽子',['c|/k/','a|/æ/','p|/p/'],B);w('map','🗺️','地图',['m|/m/','a|/æ/','p|/p/'],B);w('sad','😢','伤心',['s|/s/','a|/æ/','d|/d/'],B);w('mad','😠','生气',['m|/m/','a|/æ/','d|/d/'],B);
+w('cake','🎂','蛋糕',['c|/k/','a_e|/eɪ/','k|/k/']);w('name','🏷️','名字',['n|/n/','a_e|/eɪ/','m|/m/']);w('game','🎲','游戏',['g|/ɡ/','a_e|/eɪ/','m|/m/']);w('lake','🏞️','湖',['l|/l/','a_e|/eɪ/','k|/k/']);
+w('bed','🛏️','床',['b|/b/','e|/ɛ/','d|/d/'],B);w('pen','🖊️','笔',['p|/p/','e|/ɛ/','n|/n/'],B);w('hen','🐔','母鸡',['h|/h/','e|/ɛ/','n|/n/'],B);w('pet','🐕','宠物',['p|/p/','e|/ɛ/','t|/t/'],B);w('red','🟥','红色',['r|/r/','e|/ɛ/','d|/d/'],B);w('net','🥅','网',['n|/n/','e|/ɛ/','t|/t/'],B);
+w('me','🙋','我',['m|/m/','e|/iː/']);w('he','👦','他',['h|/h/','e|/iː/']);w('she','👧','她',['sh|/ʃ/','e|/iː/']);
+w('pig','🐷','小猪',['p|/p/','i|/ɪ/','g|/ɡ/'],B);w('wig','👩‍🦰','假发',['w|/w/','i|/ɪ/','g|/ɡ/'],B);w('kid','🧒','小孩',['k|/k/','i|/ɪ/','d|/d/'],B);w('kit','🧰','工具包',['k|/k/','i|/ɪ/','t|/t/'],B);w('sit','🪑','坐',['s|/s/','i|/ɪ/','t|/t/']);w('pin','📍','别针',['p|/p/','i|/ɪ/','n|/n/']);w('fish','🐟','鱼',['f|/f/','i|/ɪ/','sh|/ʃ/']);
+w('kite','🪁','风筝',['k|/k/','i_e|/aɪ/','t|/t/']);w('bike','🚲','自行车',['b|/b/','i_e|/aɪ/','k|/k/']);w('five','🖐️','五',['f|/f/','i_e|/aɪ/','v|/v/']);
+w('hot','♨️','热的',['h|/h/','o|/ɑ/','t|/t/'],B);w('pot','🍲','锅',['p|/p/','o|/ɑ/','t|/t/'],B);w('dog','🐶','狗',['d|/d/','o|/ɑ/','g|/ɡ/'],B);w('fox','🦊','狐狸',['f|/f/','o|/ɑ/','x|/ks/'],B);w('box','📦','盒子',['b|/b/','o|/ɑ/','x|/ks/'],B);
+w('home','🏠','家',['h|/h/','o_e|/oʊ/','m|/m/']);w('nose','👃','鼻子',['n|/n/','o_e|/oʊ/','s|/z/']);w('rope','🪢','绳',['r|/r/','o_e|/oʊ/','p|/p/']);
+w('sun','☀️','太阳',['s|/s/','u|/ʌ/','n|/n/'],B);w('run','🏃','跑',['r|/r/','u|/ʌ/','n|/n/'],B);w('cup','🥤','杯子',['c|/k/','u|/ʌ/','p|/p/'],B);w('bug','🐛','虫子',['b|/b/','u|/ʌ/','g|/ɡ/'],B);w('cub','🐻','幼兽',['c|/k/','u|/ʌ/','b|/b/'],B);w('tub','🛁','浴盆',['t|/t/','u|/ʌ/','b|/b/'],B);w('mud','🟤','泥巴',['m|/m/','u|/ʌ/','d|/d/'],B);
+w('cube','🧊','立方体',['c|/k/','u_e|/juː/','b|/b/']);w('cute','🥰','可爱',['c|/k/','u_e|/juː/','t|/t/']);w('mule','🐴','骡子',['m|/m/','u_e|/juː/','l|/l/']);w('rule','📏','规则 / 尺',['r|/r/','u_e|/uː/','l|/l/']);w('put','⬇️','放置',['p|/p/','u|/ʊ/','t|/t/']);
+w('see','👀','看见',['s|/s/','ee|/iː/'],B);w('bee','🐝','蜜蜂',['b|/b/','ee|/iː/'],B);w('tree','🌳','树',['tr|/t/+/r/','ee|/iː/'],B);w('green','🟢','绿色',['gr|/ɡ/+/r/','ee|/iː/','n|/n/'],B);w('sheep','🐑','绵羊',['sh|/ʃ/','ee|/iː/','p|/p/'],B);w('sea','🌊','海',['s|/s/','ea|/iː/'],B);w('tea','🍵','茶',['t|/t/','ea|/iː/'],B);w('eat','🍽️','吃',['ea|/iː/','t|/t/'],B);
+w('ship','🚢','船',['sh|/ʃ/','i|/ɪ/','p|/p/']);w('shop','🏬','商店',['sh|/ʃ/','o|/ɑ/','p|/p/']);w('chip','🍟','薯片',['ch|/tʃ/','i|/ɪ/','p|/p/']);w('chin','🙂','下巴',['ch|/tʃ/','i|/ɪ/','n|/n/']);w('thin','📏','薄',['th|/θ/','i|/ɪ/','n|/n/']);w('this','👉','这个',['th|/ð/','i|/ɪ/','s|/s/']);w('that','👈','那个',['th|/ð/','a|/æ/','t|/t/']);w('whale','🐋','鲸鱼',['wh|/w/','a_e|/eɪ/','l|/l/']);w('photo','📷','照片',['ph|/f/','o|/oʊ/','t|/t/','o|/oʊ/']);w('duck','🦆','鸭',['d|/d/','u|/ʌ/','ck|/k/']);w('sing','🎤','唱',['s|/s/','i|/ɪ/','ng|/ŋ/']);
+w('rain','🌧️','雨',['r|/r/','ai|/eɪ/','n|/n/']);w('train','🚂','火车',['tr|/t/+/r/','ai|/eɪ/','n|/n/']);w('play','⚽','玩',['p|/p/','l|/l/','ay|/eɪ/']);w('day','📅','白天',['d|/d/','ay|/eɪ/']);w('boat','⛵','船',['b|/b/','oa|/oʊ/','t|/t/']);w('coat','🧥','外套',['c|/k/','oa|/oʊ/','t|/t/']);w('moon','🌙','月亮',['m|/m/','oo|/uː/','n|/n/']);w('blue','🔵','蓝色',['b|/b/','l|/l/','ue|/uː/'],B);w('night','🌃','夜晚',['n|/n/','igh|/aɪ/','t|/t/']);w('light','💡','灯光',['l|/l/','igh|/aɪ/','t|/t/']);w('car','🚗','汽车',['c|/k/','ar|/ɑr/'],B);w('farm','🚜','农场',['f|/f/','ar|/ɑr/','m|/m/'],B);w('fork','🍴','叉子',['f|/f/','or|/ɔr/','k|/k/'],B);w('bird','🐦','鸟',['b|/b/','ir|/ɝ/','d|/d/'],B);w('turn','↩️','转弯',['t|/t/','ur|/ɝ/','n|/n/'],B);w('her','👩','她',['h|/h/','er|/ɝ/'],B);
+w('rabbit','🐰','兔子',['r|/r/','a|/æ/','bb|/b/','i|/ɪ/','t|/t/']);w('rose','🌹','玫瑰',['r|/r/','o_e|/oʊ/','s|/z/']);w('happy','😄','快乐',['h|/h/','a|/æ/','pp|/p/','y|/i/']);w('hill','⛰️','小山',['h|/h/','i|/ɪ/','ll|/l/']);w('yes','✅','是',['y|/j/','e|/ɛ/','s|/s/']);w('yellow','💛','黄色',['y|/j/','e|/ɛ/','ll|/l/','ow|/oʊ/']);w('yak','🐂','牦牛',['y|/j/','a|/æ/','k|/k/']);
+w('ball','⚽','球',['b|/b/','all|/ɔl/']);w('about','🔎','关于',['a|/ə/','b|/b/','ou|/aʊ/','t|/t/']);w('father','👨','爸爸',['f|/f/','a|/ɑ/','th|/ð/','er|/ɚ/']);w('son','👦','儿子',['s|/s/','o|/ʌ/','n|/n/']);
+w('zip','🤐','拉链',['z|/z/','i|/ɪ/','p|/p/']);w('zoo','🦓','动物园',['z|/z/','oo|/uː/']);w('van','🚐','货车',['v|/v/','a|/æ/','n|/n/']);w('web','🕸️','网',['w|/w/','e|/ɛ/','b|/b/']);w('milk','🥛','牛奶',['m|/m/','i|/ɪ/','l|/l/','k|/k/']);w('leaf','🍃','叶',['l|/l/','ea|/iː/','f|/f/']);w('jump','🤸','跳',['j|/dʒ/','u|/ʌ/','m|/m/','p|/p/']);
+w('queen','👑','女王',['qu|/kw/','ee|/iː/','n|/n/']);w('city','🏙️','城市',['c|/s/','i|/ɪ/','t|/t/','y|/i/']);w('giant','🦣','巨人',['g|/dʒ/','i|/aɪ/','a|/ə/','n|/n/','t|/t/']);
+w('book','📕','书',['b|/b/','oo|/ʊ/','k|/k/']);w('look','🔍','看',['l|/l/','oo|/ʊ/','k|/k/']);
+
+const S=[];function sound(id,letter,label,ipa,level,words,explain,source='',group='元音'){S.push({id,letter,label,ipa,level,words:words.split(' ').filter(x=>WORD[x]),explain,source,group})}
+sound('a_short','a','短音 /æ/','/æ/','短音','cat hat rat mat bag jam ham pan man cap map sad mad','张大嘴，发短促的 /æ/。','Go Phonics 2 · Unit 1–2');
+sound('a_long','a','长音 /eɪ/','/eɪ/','长音','cake name game lake','在 a_e 等模式中，a 通常读字母名 /eɪ/。','拓展：Magic e');
+sound('a_other','a','其他：弱读 /ə/','/ə/','进阶','about','非重读音节的 a 常弱读成 /ə/。','扩展');
+sound('a_other2','a','其他：/ɑ/','/ɑ/','进阶','father','美式英语 father 的 a 是 /ɑ/。','扩展');
+sound('e_short','e','短音 /ɛ/','/ɛ/','短音','bed pen hen pet red net','短促的 /ɛ/；留意 bed、pen 中间。','Go Phonics 2 · Unit 3');
+sound('e_long','e','长音 /iː/','/iː/','长音','me he she','词尾单独 e 在 me、he 等常读 /iː/。','拓展');
+sound('i_short','i','短音 /ɪ/','/ɪ/','短音','pig wig kid kit sit pin fish','短促的 /ɪ/。','Go Phonics 2 · Unit 4–5');
+sound('i_long','i','长音 /aɪ/','/aɪ/','长音','kite bike five','i_e 模式：kite、bike。','拓展：Magic e');
+sound('o_short','o','短音 /ɑ/（美音）','/ɑ/','短音','hot pot dog fox box','这里统一采用美式英语，英式短 o 常为 /ɒ/。','Go Phonics 2 · Unit 6–7');
+sound('o_long','o','长音 /oʊ/','/oʊ/','长音','home nose rope','o_e 模式中 o 通常读 /oʊ/。','拓展：Magic e');
+sound('o_other','o','其他：/ʌ/','/ʌ/','进阶','son','部分单词的 o 读 /ʌ/，如 son。','扩展');
+sound('u_short','u','短音 /ʌ/','/ʌ/','短音','sun run cup bug cub tub mud','短 u /ʌ/：sun、bug。','Go Phonics 2 · Unit 8–9');
+sound('u_long','u','长音 /juː/','/juː/','长音','cube cute mule','u_e 可以读 /juː/；注意并非所有词都带 /j/。','拓展：Magic e');
+sound('u_long2','u','长音变体 /uː/','/uː/','长音','rule','例如 rule 的 u_e 在美音中读 /uː/。','拓展');
+sound('u_other','u','其他：/ʊ/','/ʊ/','进阶','put','如 put 的 /ʊ/，要作为例外组记忆。','扩展');
+const CONS=[['b','/b/','bag bee bed'],['c','/k/','cat cake cup'],['d','/d/','dog duck dad'],['f','/f/','fish fox farm'],['g','/ɡ/','green game pig'],['h','/h/','hat hen happy'],['j','/dʒ/','jam jump'],['k','/k/','kid kit kite'],['l','/l/','lake leaf light'],['m','/m/','man mat mud'],['n','/n/','net nose night'],['p','/p/','pig pen pot'],['q','/kw/','queen'],['r','/r/','rat run red'],['s','/s/','sun sea sit'],['t','/t/','tea tub tree'],['v','/v/','van five'],['w','/w/','web wig whale'],['x','/ks/','fox box'],['y','/j/','yes yellow yak'],['z','/z/','zip zoo']];
+for(let [l,p,ws] of CONS)sound(l+'_basic',l,'常用读音 '+p,p,'基础',ws,(l==='q'?'q 通常和 u 组成 qu，合起来发 /kw/；q 本身不是独立的 /kw/ 音。':'示例词用于识别字母对应的声音；特殊词形与第二种读法以后扩展。'),'Go Phonics 1 / 拓展示例','辅音');
+sound('c_soft','c','软 c /s/','/s/','进阶','', '如 city 的首音，进阶补充。','扩展','辅音');
+sound('g_soft','g','软 g /dʒ/','/dʒ/','进阶','', '如 giant 的首音，进阶补充。','扩展','辅音');
+sound('s_voiced','s','浊音 /z/','/z/','进阶','nose rose','s 在 nose、rose 中读 /z/。','扩展','辅音');
+const COMB=[
+ ['sh','/ʃ/','ship shop fish sheep','两个字母发一个音（辅音字母组合）','Digraphs'],
+ ['ch','/tʃ/','chip chin','辅音字母组合，读 /tʃ/。','Digraphs'],
+ ['th','/θ/','thin','清辅音 /θ/，舌尖轻触齿间。','Digraphs'],
+ ['th','/ð/','this that','浊辅音 /ð/，声带振动。','Digraphs'],
+ ['wh','/w/','whale','多数美音词中常读 /w/。','Digraphs'],
+ ['ph','/f/','photo','ph 通常代表 /f/。','Digraphs'],
+ ['ck','/k/','duck','字母组合 ck 通常读 /k/。','Digraphs'],
+ ['ng','/ŋ/','sing','词尾 ng 在 sing 中读 /ŋ/。','Digraphs'],
+ ['ee','/iː/','see bee tree green sheep','ee 常读 /iː/。','Go Phonics 2 · Unit 13'],
+ ['ea','/iː/','sea tea eat','本单元 ea 读 /iː/，其他单词也可能读短 e。','Go Phonics 2 · Unit 13'],
+ ['ai','/eɪ/','rain train','ai 常读 /eɪ/。','拓展'],
+ ['ay','/eɪ/','play day','ay 常读 /eɪ/。','拓展'],
+ ['oa','/oʊ/','boat coat','oa 常读 /oʊ/。','拓展'],
+ ['oo','/uː/','moon','部分 oo 读 /uː/。','Go Phonics 2 · Unit 14'],
+ ['oo','/ʊ/','book look','部分 oo 读 /ʊ/。','拓展'],
+ ['ue','/uː/','blue','ue 在 blue 读 /uː/。','Go Phonics 2 · Unit 14'],
+ ['igh','/aɪ/','night light','igh 常读 /aɪ/。','拓展'],
+ ['ar','/ɑr/','car farm','这里采用美式 r 音。','Go Phonics 2 · Unit 10'],
+ ['or','/ɔr/','fork','这里采用美式 r 音。','Go Phonics 2 · Unit 11'],
+ ['er','/ɝ/','her','美音 er、ir、ur 的部分单词发相似音。','Go Phonics 2 · Unit 12'],
+ ['ir','/ɝ/','bird','美音 er、ir、ur 的部分单词发相似音。','Go Phonics 2 · Unit 12'],
+ ['ur','/ɝ/','turn','美音 er、ir、ur 的部分单词发相似音。','Go Phonics 2 · Unit 12'],
+ ['tr','/t/ + /r/','tree train','这是辅音连缀：两个音连续读，不是一个单音。','Blends']
+];
+for(let i=0;i<COMB.length;i++){let [l,p,ws,ex,src]=COMB[i];sound('co_'+i,l,(src==='Blends'?'辅音连缀 ':'字母组合 ')+p,p,'组合',ws,ex,src,'组合音')}
+const PASSAGES=[
+{id:'a_rat',title:'The Cat and the Hat',emoji:'🐱',soundIds:['a_short'],source:'原创练读 · 对应 Go Phonics 2 · Unit 1（短 a、-at）',lines:['A cat has a hat.','The cat sits on a mat.','A rat runs past.'],highlight:['cat','hat','mat','rat'],desc:'用同一组 -at 词族练短 a；为原创练读。'},
+{id:'e_hen',title:'A Red Hen',emoji:'🐔',soundIds:['e_short'],source:'原创练读 · 对应 Go Phonics 2 · Unit 3（短 e）',lines:['A red hen is on the bed.','The hen has a pen.'],highlight:['red','hen','bed','pen'],desc:'短 e，听清 /ɛ/。'},
+{id:'i_pig',title:'The Big Pig',emoji:'🐷',soundIds:['i_short'],source:'原创练读 · 对应 Go Phonics 2 · Unit 4（短 i）',lines:['A pig has a wig.','The big pig can sit.'],highlight:['pig','wig','big','sit'],desc:'短 i，比较 big 和 pig。'},
+{id:'u_tub',title:'The Cub and the Tub',emoji:'🛁',soundIds:['u_short'],source:'原创练读 · 对应 Go Phonics 2 · Unit 8（短 u）',lines:['A cub jumps in the tub.','The cub has fun.'],highlight:['cub','tub','fun'],desc:'短 u，边读边指词。'},
+{id:'ee_sea',title:'I See the Sea',emoji:'🌊',soundIds:['co_8','co_9'],source:'Go Phonics 2 · Unit 13，保留一条教材例句；其余为原创练读',lines:['I see the sea.','The sea is blue.','I see a green tree.'],highlight:['see','sea','green','tree'],desc:'ee 与 ea 在 see/sea 中都发 /iː/。'},
+{id:'magic_a',title:'Kate and the Cake',emoji:'🎂',soundIds:['a_long','vl_magic'],source:'原创练读 · 对应 Go Phonics 3 · Unit 5（a_e）',lines:['Kate has a cake.','Kate can bake.'],highlight:['Kate','cake','bake'],desc:'Magic e；注意最后 e 不单独发音。'},
+{id:'sh_shop',title:'At the Shop',emoji:'🛍️',soundIds:['co_1'],source:'原创练读 · 对应 Go Phonics 5（sh）',lines:['A sheep is in the shop.','The sheep has a shell.'],highlight:['sheep','shop','shell'],desc:'sh 是一个 /ʃ/ 音。'},
+{id:'r_run',title:'Run, Rabbit!',emoji:'🐇',soundIds:['r_basic'],source:'原创练读 · 对应 Go Phonics 1 · Rr',lines:['A red rabbit can run.','Run to the tree!'],highlight:['red','rabbit','run'],desc:'字母 r 的词首发音。'},
+{id:'br_bread',title:'Bread for the Bear',emoji:'🐻',soundIds:['bl_br','co_br'],source:'原创练读 · 对应 Go Phonics 4 · br',lines:['A brown bear brings bread.','The bear has a brush.'],highlight:['brown','brings','bread','brush'],desc:'br 保留 /b/、/r/ 两个辅音。'}
+];
+// Extra words for source-indexed navigation; every entry uses grapheme/phoneme groups.
+[
+ ['bake','🥧','烘焙',['b|/b/','a_e|/eɪ/','k|/k/']],
+ ['take','🤲','拿',['t|/t/','a_e|/eɪ/','k|/k/']],
+ ['ride','🚲','骑',['r|/r/','i_e|/aɪ/','d|/d/']],
+ ['smile','😃','微笑',['s|/s/','m|/m/','i_e|/aɪ/','l|/l/']],
+ ['pole','🎏','杆子',['p|/p/','o_e|/oʊ/','l|/l/']],
+ ['phone','☎️','电话',['ph|/f/','o_e|/oʊ/','n|/n/']],
+ ['tune','🎵','旋律',['t|/t/','u_e|/uː/','n|/n/']],
+ ['Pete','👦','彼得',['p|/p/','e_e|/iː/','t|/t/']],
+ ['Steve','🧒','史蒂夫',['s|/s/','t|/t/','e_e|/iː/','v|/v/']],
+ ['clap','👏','拍手',['cl|/k/+/l/','a|/æ/','p|/p/']],
+ ['blue','🔵','蓝色',['bl|/b/+/l/','ue|/uː/']],
+ ['plum','🍑','李子',['pl|/p/+/l/','u|/ʌ/','m|/m/']],
+ ['flag','🚩','旗',['fl|/f/+/l/','a|/æ/','g|/ɡ/']],
+ ['sleep','💤','睡觉',['sl|/s/+/l/','ee|/iː/','p|/p/']],
+ ['bread','🍞','面包',['br|/b/+/r/','ea|/ɛ/','d|/d/']],
+ ['brush','🪥','刷子',['br|/b/+/r/','u|/ʌ/','sh|/ʃ/']],
+ ['grass','🌱','草',['gr|/ɡ/+/r/','a|/æ/','ss|/s/']],
+ ['crab','🦀','螃蟹',['cr|/k/+/r/','a|/æ/','b|/b/']],
+ ['drum','🥁','鼓',['dr|/d/+/r/','u|/ʌ/','m|/m/']],
+ ['frog','🐸','青蛙',['fr|/f/+/r/','o|/ɑ/','g|/ɡ/']],
+ ['trip','🧳','旅行',['tr|/t/+/r/','i|/ɪ/','p|/p/']],
+ ['star','⭐','星',['st|/s/+/t/','ar|/ɑr/']],
+ ['stop','🛑','停止',['st|/s/+/t/','o|/ɑ/','p|/p/']],
+ ['swim','🏊','游泳',['sw|/s/+/w/','i|/ɪ/','m|/m/']],
+ ['swing','🛝','秋千',['sw|/s/+/w/','i|/ɪ/','ng|/ŋ/']],
+ ['smell','👃','闻',['sm|/s/+/m/','e|/ɛ/','ll|/l/']],
+ ['snake','🐍','蛇',['sn|/s/+/n/','a_e|/eɪ/','k|/k/']],
+ ['skate','⛸️','滑冰',['sk|/s/+/k/','a_e|/eɪ/','t|/t/']],
+ ['spoon','🥄','勺子',['sp|/s/+/p/','oo|/uː/','n|/n/']],
+ ['spring','🌷','春天',['spr|/s/+/p/+/r/','i|/ɪ/','ng|/ŋ/']],
+ ['street','🛣️','街道',['str|/s/+/t/+/r/','ee|/iː/','t|/t/']],
+ ['screen','🖥️','屏幕',['scr|/s/+/k/+/r/','ee|/iː/','n|/n/']],
+ ['split','🪓','分开',['spl|/s/+/p/+/l/','i|/ɪ/','t|/t/']],
+ ['square','🟨','正方形',['squ|/s/+/k/+/w/','are|/ɛr/']],
+ ['sphere','⚪','球体',['sph|/s/+/f/','ere|/ɪr/']],
+ ['boy','👦','男孩',['b|/b/','oy|/ɔɪ/']],
+ ['coin','🪙','硬币',['c|/k/','oi|/ɔɪ/','n|/n/']],
+ ['sound','🔊','声音',['s|/s/','ou|/aʊ/','n|/n/','d|/d/']],
+ ['cow','🐄','奶牛',['c|/k/','ow|/aʊ/']],
+ ['snow','❄️','雪',['s|/s/','n|/n/','ow|/oʊ/']],
+ ['window','🪟','窗户',['w|/w/','i|/ɪ/','n|/n/','d|/d/','ow|/oʊ/']],
+ ['paw','🐾','爪子',['p|/p/','aw|/ɔ/']],
+ ['few','👌','一些',['f|/f/','ew|/juː/']],
+ ['blew','💨','吹了',['bl|/b/+/l/','ew|/uː/']],
+ ['boot','🥾','靴',['b|/b/','oo|/uː/','t|/t/']],
+ ['foot','🦶','脚',['f|/f/','oo|/ʊ/','t|/t/']],
+ ['car','🚗','汽车',['c|/k/','ar|/ɑr/']],
+ ['short','🩳','短的',['sh|/ʃ/','or|/ɔr/','t|/t/']],
+ ['hurt','🩹','疼',['h|/h/','ur|/ɝ/','t|/t/']],
+ ['jam','🍓','果酱',['j|/dʒ/','a|/æ/','m|/m/']],
+ ['ham','🍖','火腿',['h|/h/','a|/æ/','m|/m/']],
+ ['pan','🍳','平底锅',['p|/p/','a|/æ/','n|/n/']],
+ ['hat','🎩','帽子',['h|/h/','a|/æ/','t|/t/']],
+ ['mat','🧘','地垫',['m|/m/','a|/æ/','t|/t/']],
+ ['rat','🐀','老鼠',['r|/r/','a|/æ/','t|/t/']],
+ ['cat','🐈','猫',['c|/k/','a|/æ/','t|/t/']],
+ ['bag','🎒','包',['b|/b/','a|/æ/','g|/ɡ/']],
+ ['cap','🧢','帽子',['c|/k/','a|/æ/','p|/p/']],
+ ['map','🗺️','地图',['m|/m/','a|/æ/','p|/p/']],
+ ['sad','😢','伤心',['s|/s/','a|/æ/','d|/d/']],
+ ['mad','😠','生气',['m|/m/','a|/æ/','d|/d/']]
+].forEach(x=>{if(!WORD[x[0]])w(...x)});
+// Add sound mappings from Go Phonics 3-5 while preserving user-defined ordering, not book ordering.
+[
+ ['ve_e','e','长音 /iː/（e_e）','/iː/','长音','Pete Steve','Go Phonics 3 · U8','元音'],
+ ['ve_ea','e','其他 /ɛ/（ea）','/ɛ/','进阶','bread','Go Phonics 3 · 对比拓展','元音'],
+ ['vl_magic','a_e','魔法 e /eɪ/','/eɪ/','组合','bake cake take','Go Phonics 3 · U5','组合音'],
+ ['vl_magic_i','i_e','魔法 e /aɪ/','/aɪ/','组合','bike kite ride','Go Phonics 3 · U6','组合音'],
+ ['vl_magic_o','o_e','魔法 e /oʊ/','/oʊ/','组合','home nose phone','Go Phonics 3 · U7','组合音'],
+ ['vl_magic_e','e_e','魔法 e /iː/','/iː/','组合','Pete Steve','Go Phonics 3 · U8','组合音'],
+ ['vl_magic_u','u_e','魔法 e /juː/','/juː/','组合','cube cute mule','Go Phonics 3 · U9','组合音'],
+ ['vl_oi','oi','元音组合 /ɔɪ/','/ɔɪ/','组合','coin','Go Phonics 3 · U2','组合音'],
+ ['vl_oy','oy','元音组合 /ɔɪ/','/ɔɪ/','组合','boy','Go Phonics 3 · U2','组合音'],
+ ['vl_ou','ou','元音组合 /aʊ/','/aʊ/','组合','sound','Go Phonics 3 · U4','组合音'],
+ ['vl_ow1','ow','元音组合 /oʊ/','/oʊ/','组合','snow window','Go Phonics 3 · U13','组合音'],
+ ['vl_ow2','ow','元音组合 /aʊ/','/aʊ/','组合','cow','Go Phonics 3 · U14','组合音'],
+ ['vl_aw','aw','元音组合 /ɔ/','/ɔ/','组合','paw','Go Phonics 3 · U10','组合音'],
+ ['vl_ew1','ew','元音组合 /juː/','/juː/','组合','few','Go Phonics 3 · U11','组合音'],
+ ['vl_ew2','ew','元音组合 /uː/','/uː/','组合','blew','Go Phonics 3 · U12','组合音'],
+ ['vl_oo_short','oo','元音组合 /ʊ/','/ʊ/','组合','book foot','Go Phonics 3 · U15','组合音'],
+ ['vl_oo_long','oo','元音组合 /uː/','/uː/','组合','moon boot','Go Phonics 3 · U15','组合音'],
+ ['bl_bl','bl','辅音连缀 /b/ + /l/','/b/ + /l/','组合','blue','Go Phonics 4 · U1','组合音'],
+ ['bl_pl','pl','辅音连缀 /p/ + /l/','/p/ + /l/','组合','plum play','Go Phonics 4 · U1','组合音'],
+ ['bl_cl','cl','辅音连缀 /k/ + /l/','/k/ + /l/','组合','clap','Go Phonics 4 · U2','组合音'],
+ ['bl_gl','gl','辅音连缀 /ɡ/ + /l/','/ɡ/ + /l/','组合','globe','Go Phonics 4 · U2','组合音'],
+ ['bl_fl','fl','辅音连缀 /f/ + /l/','/f/ + /l/','组合','flag','Go Phonics 4 · U3','组合音'],
+ ['bl_sl','sl','辅音连缀 /s/ + /l/','/s/ + /l/','组合','sleep','Go Phonics 4 · U3','组合音'],
+ ['bl_br','br','辅音连缀 /b/ + /r/','/b/ + /r/','组合','bread brush','Go Phonics 4 · U4','组合音'],
+ ['bl_pr','pr','辅音连缀 /p/ + /r/','/p/ + /r/','组合','prize','Go Phonics 4 · U4','组合音'],
+ ['bl_cr','cr','辅音连缀 /k/ + /r/','/k/ + /r/','组合','crab','Go Phonics 4 · U5','组合音'],
+ ['bl_gr','gr','辅音连缀 /ɡ/ + /r/','/ɡ/ + /r/','组合','green grass','Go Phonics 4 · U5','组合音'],
+ ['bl_dr','dr','辅音连缀 /d/ + /r/','/d/ + /r/','组合','drum','Go Phonics 4 · U6','组合音'],
+ ['bl_fr','fr','辅音连缀 /f/ + /r/','/f/ + /r/','组合','frog','Go Phonics 4 · U7','组合音'],
+ ['bl_st','st','辅音连缀 /s/ + /t/','/s/ + /t/','组合','star stop','Go Phonics 4 · U11','组合音'],
+ ['bl_sw','sw','辅音连缀 /s/ + /w/','/s/ + /w/','组合','swim swing','Go Phonics 4 · U13','组合音'],
+ ['bl_sm','sm','辅音连缀 /s/ + /m/','/s/ + /m/','组合','smell','Go Phonics 4 · U12','组合音'],
+ ['bl_sn','sn','辅音连缀 /s/ + /n/','/s/ + /n/','组合','snake','Go Phonics 4 · U12','组合音'],
+ ['bl_sk','sk','辅音连缀 /s/ + /k/','/s/ + /k/','组合','skate','Go Phonics 4 · U10','组合音'],
+ ['bl_sp','sp','辅音连缀 /s/ + /p/','/s/ + /p/','组合','spoon','Go Phonics 4 · U11','组合音'],
+ ['bl_scr','scr','三辅音连缀','/s/ + /k/ + /r/','组合','screen','Go Phonics 4 · U14','组合音'],
+ ['bl_spr','spr','三辅音连缀','/s/ + /p/ + /r/','组合','spring','Go Phonics 4 · U14','组合音'],
+ ['bl_str','str','三辅音连缀','/s/ + /t/ + /r/','组合','street','Go Phonics 4 · U14','组合音'],
+ ['bl_spl','spl','三辅音连缀','/s/ + /p/ + /l/','组合','split','Go Phonics 4 · U15','组合音'],
+ ['bl_squ','squ','辅音连缀','/s/ + /k/ + /w/','组合','square','Go Phonics 4 · U15','组合音'],
+ ['bl_sph','sph','辅音连缀（s+ph）','/s/ + /f/','组合','sphere','Go Phonics 4 · U15','组合音'],
+].forEach(([id,letter,label,ipa,level,words,source,group])=>sound(id,letter,label,ipa,level,words,'展示常见发音；以例词的真实读音为准。',source,group));
+// Align selected references with the user-supplied Go Phonics books.
+S.forEach(s=>{if(['a_long','i_long','o_long','u_long'].includes(s.id)) s.source='Go Phonics 3 · Magic e'; if(['co_0','co_1','co_2','co_3','co_5'].includes(s.id)) s.source='Go Phonics 5 · Digraphs';});
+// Add example words to older sounds where the corpus had no coverage.
+S.forEach(s=>{
+ if(s.id==='co_9')s.words.push('leaf');
+ if(s.id==='co_7')s.words.push('swing');
+});
+
+
+const $=s=>document.querySelector(s);
+const h=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const st={page:'home',category:'元音',letter:'a',sound:'a_short',word:'cat',story:'a_rat',filter:'双字母',search:'',highlight:-1,step:-1,voice:'',speed:1.0,quiz:null,choice:null};
+try{Object.assign(st,JSON.parse(localStorage.getItem('ls_phonics_v02')||'{}'))}catch{}
+const col=['#fa71a8','#e7a038','#74b4ff','#60d8be','#9d76f4','#f78c60'];
+const cons='bcdfghjklmnpqrstvwxyz'.split('');
+const types=[['双字母','sh ch th wh ph ck ng'],['元音组合','ee ea ai ay oa oo ue igh oi oy ou aw ew ow au'],['Magic e','a_e i_e o_e e_e u_e'],['R 控制','ar or er ir ur'],['辅音连缀','bl pl cl gl fl sl br pr cr gr dr tr fr sc sk sp st sm sn sw dw tw scr spr str sph spl squ']];
+const soundLetters = letter=>S.filter(s=>s.letter===letter&&(st.category==='组合音'?s.group==='组合音':s.group===st.category));
+function sortedSounds(ary){let vals={短音:0,长音:1,基础:0,组合:2,进阶:3};return [...ary].sort((a,b)=>(vals[a.level]??4)-(vals[b.level]??4))}
+function save(){try{localStorage.setItem('ls_phonics_v02',JSON.stringify({category:st.category,filter:st.filter,voice:st.voice,speed:st.speed}))}catch{}}
+function go(page,upd={}){window.speechSynthesis?.cancel?.();Object.assign(st,{page,highlight:-1,step:-1,choice:null},upd);save();render();window.scrollTo(0,0)}
+function toast(t){let el=$('.toast');if(!el)return;el.textContent=t;el.style.display='block';clearTimeout(toast.timer);toast.timer=setTimeout(()=>el.style.display='none',3300)}
+let voices=[];function getVoices(){if(!('speechSynthesis' in window))return[];return voices=speechSynthesis.getVoices().filter(x=>x.lang.toLowerCase().startsWith('en'))}
+if('speechSynthesis' in window){speechSynthesis.addEventListener('voiceschanged',getVoices)}
+function say(text,cb){if(!('speechSynthesis' in window)){toast('当前浏览器不支持语音，请家长先示范');return}getVoices();let v=voices.find(x=>x.voiceURI===st.voice)||voices.find(x=>/samantha|ava|serena|karen|victoria|jenny|aria/i.test(x.name))||voices.find(x=>x.lang==='en-US')||voices[0];if(!v){toast('尚未检测到英语声线，请在设置中检查');return}speechSynthesis.cancel();let u=new SpeechSynthesisUtterance(text);u.lang=v.lang||'en-US';u.voice=v;u.rate=st.speed;u.pitch=1;u.onend=()=>cb?.();u.onerror=()=>toast('播放失败，请尝试切换英语声线');speechSynthesis.speak(u)}
+// Pure phoneme audio from a CC0 phonetic recording collection is opt-in only; this first review build doesn't claim it is calibrated for child phonics.
+function pureSample(){const a=S.find(x=>x.id===st.sound);if(!a.words.length)return toast('该音的例词仍在整理');say(a.words[0]);toast('🔊 当前播放完整例词 '+a.words[0]+'，不是字母名称，也不是孤立音素录音。')}
+function logo(){return `<header class="top"><div class="brandline"><div class="brandmark">LITTLE<br>STEPS ✦</div><div><div class="tinytitle">PHONICS PLAYGROUND</div><div class="brandmain">声音探险岛</div></div></div><button class="iconbutton" data-action="settings" aria-label="语音设置">⚙️</button></header>`}
+function nav(){return `<nav class="bottom" aria-label="主要导航">${[['home','🔤','发音检索'],['words','🖼️','单词卡'],['stories','📖','短文读'],['quiz','🎯','小游戏']].map(([a,b,c])=>`<button class="navbutton ${st.page===a?'active':''}" data-action="${a}"><strong>${b}</strong><small>${c}</small></button>`).join('')}</nav>`}
+function tabs(){return `<div class="tabs">${[['元音','VOWELS'],['辅音','CONSONANTS'],['组合音','TEAMS & BLENDS']].map(([x,en])=>`<button data-action="category" data-key="${x}" class="tab ${st.category===x?'active':''}">${x}<span>${en}</span></button>`).join('')}</div>`}
+function section(name,sub=''){return `<div class="section"><h2>${name}</h2>${sub?`<div class="micro">${sub}</div>`:''}</div>`}
+function vowelCard(x,i){let so=sortedSounds(soundLetters(x));return `<button class="vowel" data-action="letter" data-key="${x}" style="--letter-bg:${col[i]}"><span class="kidletter">${x}</span><span><span class="vtitle">${x.toUpperCase()} · ${x}</span><span class="vsubtitle">${so.length} 种常见发音</span><span class="pills"><span class="pill short">短音 ${so.find(a=>a.level==='短音')?.ipa||''}</span><span class="pill long">长音 ${so.find(a=>a.level==='长音')?.ipa||''}</span></span></span><span class="arrow">›</span></button>`}
+function comboCards(){let list=types.find(x=>x[0]===st.filter)?.[1].split(' ')||[];let made=list.map(ch=>{let ary=soundLetters(ch);return `<button class="combocard" data-action="letter" data-key="${h(ch)}"><strong>${h(ch)}</strong><small>${ary.length?ary[0].ipa:'逐音合读'}</small></button>`}).join('');return `<div class="comboFilters">${types.map(([name])=>`<button class="filter ${st.filter===name?'active':''}" data-action="filter" data-key="${name}">${name}</button>`).join('')}</div><div class="combos">${made}</div>`}
+function home(){const q=st.search.trim().toLowerCase();if(q){const s=S.filter(x=>[x.letter,x.ipa,x.label].some(t=>t.toLowerCase().includes(q))).slice(0,25);const w=Object.values(WORD).filter(x=>[x.id,x.cn].some(t=>t.toLowerCase().includes(q))).slice(0,25);return `${section('🔎 搜索结果','点击发音进入单词表，点击词卡直接开始拼读。')}<div class="soundlist">${s.map(soundRow).join('')}</div><div class="wordgrid">${w.map(wordTile).join('')}</div>${!s.length&&!w.length?'<div class="mutedbox">没有找到匹配内容。</div>':''}`}
+if(st.category==='元音')return `${section('① 元音 Vowels','严格按你的顺序：a → e → i → o → u。每个字母内部先短音，再长音，其他常见读法随后。')}<div class="featuregrid">${'aeiou'.split('').map(vowelCard).join('')}</div>`;
+if(st.category==='辅音')return `${section('② 辅音 Consonants','与元音完全分开检索。点开任一辅音，先看发音，再看例词。')}<div class="congrid">${cons.map((c,i)=>`<button class="squareletter" data-action="letter" data-key="${c}" style="--letter-bg:${col[i%col.length]}"><strong>${c}</strong><small>${soundLetters(c)?.[0]?.ipa||'/…/'}</small></button>`).join('')}</div>`;
+return `${section('③ 组合音 & 连缀','先分别认识元音、辅音，再在这里学习字母组合。注意：sh 是一个音；bl 是两个辅音连续读。')}${comboCards()}`}
+function wordTile(x){return `<button class="wordtile" data-action="word" data-key="${h(x.id)}"><div class="wordimage">${x.emoji}</div><strong>${h(x.id)}</strong><span>${h(x.cn)} · 点击拼读 ›</span></button>`}
+function soundRow(x){let w=x.words.slice(0,3).join(' · ')||'例词整理中';let mark=x.level==='短音'?'短音 · SHORT':x.level==='长音'?'长音 · LONG':x.level==='进阶'?'其他常见读法':'发音规律';return `<button class="srow" data-action="sound" data-key="${h(x.id)}"><div class="sipa">${h(x.ipa)}</div><div style="flex:1"><strong>${h(x.label)}</strong><div class="samples">${h(w)}</div><div class="rowtype">${mark}</div></div><span class="arrow">›</span></button>`}
+function letter(){const ary=sortedSounds(soundLetters(st.letter));const extra=st.category==='元音'?`<p>先学短音 → 再学长音 → 其他常见读法</p>`:st.category==='辅音'?'<p>这里先看辅音本身；组合到单词时才和元音拼在一起。</p>':'<p>组合音 / 连缀：按真实单词的发音练习。</p>';return `<button class="back" data-action="home">← 返回${st.category}</button><div class="letterhero"><div class="huge">${h(st.letter)}</div><div><h2>${st.category==='元音'?'Vowel Sounds':st.category==='辅音'?'Consonant Sounds':'Letter Teams'}</h2>${extra}</div></div>${section('点击一种发音','进入单词列表后，每个单词都可以看图 → 拆音 → 合音 → 整词 → 短文。')}<div class="soundlist">${ary.map(soundRow).join('')}</div>${!ary.length?'<div class="mutedbox">该组合正在补充例词，暂不提供不准确的音频。</div>':''}`}
+function soundPage(){const s=S.find(x=>x.id===st.sound);if(!s)return home();const stories=PASSAGES.filter(x=>x.soundIds.includes(s.id));return `<button class="back" data-action="letter" data-key="${h(s.letter)}">← ${h(s.letter)} 的全部发音</button><div class="pagebox"><div class="soundbig"><div class="ipa">${h(s.ipa)}</div><div><h2>${h(s.letter)} · ${h(s.label)}</h2><p>${h(s.explain)}</p></div></div><button data-action="sample" class="btn secondary full" style="margin-top:15px">🔊 听例词示范</button><div class="soundnotice">独立音素的专业录音仍在接入；目前示范播放该音的完整例词，不把字母名称冒充音素。${s.source?' · '+h(s.source):''}</div></div>${section('🖼️ 看图选单词','每张卡片都能点进逐音拼读。')}<div class="wordgrid">${s.words.map(k=>wordTile(WORD[k])).join('')}</div>${stories.length?section('📖 关联的 Go Phonics 短文'):''}${stories.map(storyTile).join('')}`}
+function chunks(word){return word.parts.map((p,i)=>`<button class="phonemtile ${st.step===i?'chosen':''} ${p.silent?'silent':''}" data-action="phoneme" data-key="${i}"><strong>${h(p.letters)}</strong><span>${h(p.ipa)||'静音'}</span></button>`).join('')}
+function wordPage(){const x=WORD[st.word]||WORD.cat;const so=S.find(z=>z.id===st.sound);const story=PASSAGES.filter(z=>so&&z.soundIds.includes(so.id)).slice(0,3);return `<button class="back" data-action="sound" data-key="${h(st.sound)}">← 返回发音例词</button><div class="pagebox"><div class="word-hero-image">${x.emoji}</div><div class="wordtitle">${h(x.id)}</div><div class="wordcn">${h(x.cn)}</div><div class="routehint"><span>① 看图</span><span>② 拆音</span><span>③ 合音</span><span>④ 整词</span></div><div class="progresssteps">${chunks(x)}</div><div class="wordaction"><button class="btn secondary" data-action="nextphoneme">👆 逐音指读</button><button class="btn" data-action="wholeword" data-key="${h(x.id)}">🔊 整词朗读</button></div><div class="blendingguide" id="blendmsg">${st.step===-1?'先按「逐音指读」，逐个看到拼写与 IPA；再点「整词朗读」听完整单词。':st.step<x.parts.length?`第 ${st.step+1} 个：<b>${h(x.parts[st.step].letters)} ${h(x.parts[st.step].ipa)||'不发音'}</b>。先模仿这个音，再点击下一步。`:'🌟 把刚才的声音连起来！然后听自然速度的整个单词。'}</div><div class="soundnotice">普通英语语音只读整词或句子；逐音按钮展示目标音素，**不把单独字母读成字母名称**。正式逐音语音需要经审核的独立录音。</div></div><div class="pagebox"><b>⭐ 今日练习</b><p class="micro">看图先说，再播放英语核对。你可以标记为今天练过。</p><button class="btn ghost full" data-action="done" data-key="${h(x.id)}">完成练习 · 保存进度</button></div>${story.length?section('接下来读一小段'):''}${story.map(storyTile).join('')}`}
+function storyTile(p){return `<button class="storycard" data-action="story" data-key="${p.id}"><span class="emoji">${p.emoji}</span><span style="flex:1"><strong>${h(p.title)}</strong><small>${h(p.source)}</small></span><span class="arrow">›</span></button>`}
+function stories(){return `${section('📖 Go Phonics · 读一小段','这是阅读区，不改变元音/辅音/组合音的检索顺序。先单词后短文；教材与原创拓展明确区分。')}${PASSAGES.map(storyTile).join('')}`}
+function emphasise(p,line){return line.split(/(\s+)/).map(t=>{let w=t.toLowerCase().replace(/^[^a-z]+|[^a-z]+$/g,'');return p.highlight.some(x=>x.toLowerCase()===w)?`<span class="hl">${h(t)}</span>`:h(t)}).join('')}
+function storyPage(){let p=PASSAGES.find(x=>x.id===st.story)||PASSAGES[0];return `<button class="back" data-action="stories">← 所有短文</button><div class="pagebox"><div style="text-align:center;font-size:66px">${p.emoji}</div><h2 style="text-align:center;margin:2px 0 5px">${h(p.title)}</h2><div class="micro" style="text-align:center">${h(p.source)}</div><div class="storyreading">${p.lines.map((l,i)=>`<button class="storyline ${st.highlight===i?'active':''}" data-action="line" data-key="${i}"><span>${emphasise(p,l)}</span><span class="speaker">🔊</span></button>`).join('')}</div><div class="storybuttons"><button class="btn" data-action="readall">🔊 连续逐句读</button><button class="btn ghost" data-action="stop">■ 停止</button></div><div class="fineprint">点击任意一句播放英文。高亮是教学目标词；不是 Go Phonics 出版社原声音频。</div></div>`}
+function quizPage(){const q=st.quiz||{sound:'a_short',answers:['cat','pig','bed','sun'],right:'cat'};let s=S.find(x=>x.id===q.sound);return `${section('🎯 声音侦探','练习听例词、观察单词，找到指定的目标音。')}<div class="pagebox"><div class="tinytitle">目标发音</div><div style="font-size:51px;font-weight:1000;color:#5d39d3;margin:10px 0">${s.ipa}</div><div style="font-size:13px;color:#7b6c9d">${h(s.letter)} · ${h(s.label)}</div><div class="storybuttons"><button class="btn secondary" data-action="quizsample">🔊 听例词</button><button class="btn ghost" data-action="newquiz">换一道题</button></div></div><div class="quizChoices">${q.answers.map(k=>`<button data-action="choose" data-key="${k}" class="answer ${st.choice===k?(k===q.right?'right':'wrong'):''}"><span class="emoji">${WORD[k]?.emoji||'📘'}</span>${h(k)}<span style="margin-left:auto;font-size:18px">${st.choice===k?(k===q.right?'✓':'↻'):'›'}</span></button>`).join('')}</div><div class="hint">${st.choice==null?'点击一个词，再听完整单词核对。':st.choice===q.right?'答对啦！这次是在辨认目标音。':'可以再听一次例词，再试一试。'}</div>`}
+function randomQuiz(){let arr=[['a_short','cat','sun','pig','bed'],['e_short','bed','cat','pig','sun'],['i_short','pig','bed','cat','sun'],['u_short','sun','cat','bed','pig'],['a_long','cake','cat','bed','pig'],['co_8','bee','cat','pig','sun'],['co_9','sea','cat','pig','bed']];let el=arr[Math.floor(Math.random()*arr.length)];st.quiz={sound:el[0],right:el[1],answers:el.slice(1).sort(()=>Math.random()-.5)};st.choice=null;render()}
+function settings(){getVoices();return `<button class="back" data-action="home">← 返回首页</button>${section('⚙️ 声音设置','整词和短文使用设备英语声线；可调语速。')}<div class="pagebox"><label for="voice" class="micro"><b>英语声线</b></label><select id="voice" class="field"><option value="">优先选自然的英语声线</option>${voices.map(v=>`<option value="${h(v.voiceURI)}" ${v.voiceURI===st.voice?'selected':''}>${h(v.name)} — ${h(v.lang)}</option>`).join('')}</select><p class="micro">语速：<b id="rLabel">${st.speed.toFixed(2)}×</b></p><input type="range" id="speed" min="0.85" max="1.1" step="0.05" value="${st.speed}" style="width:100%;margin-bottom:17px"><button class="btn secondary full" data-action="test">🔊 试听 I see the sea.</button><div class="soundnotice">本版本的整词与短句由设备朗读。单音素经过审核的专业配音尚未接入；没有把字母名称当成音素。声线是否自然取决于你的 iPhone 已安装语音。</div></div><div class="pagebox"><b>使用说明</b><p class="micro">1. 先选元音字母，短音在前、长音在后。<br>2. 辅音是独立索引。<br>3. 组合音在第三栏。<br>4. 在单词页面把元音和辅音合成一个词。<br>5. 再读教材短文。</p><p class="fineprint">内容优先对应你上传的 Go Phonics 1–5，但课程导航不按照书号或 Unit 排序。</p></div>`}
+function render(){let c=st.page==='home'?home():st.page==='letter'?letter():st.page==='sound'?soundPage():st.page==='word'?wordPage():st.page==='stories'?stories():st.page==='story'?storyPage():st.page==='quiz'?quizPage():st.page==='words'?`${section('🖼️ 单词图片库','点击任意单词，进入逐音和整词练习。')}<div class="wordgrid">${Object.values(WORD).filter(x=>x.id.includes(st.search.toLowerCase())||x.cn.includes(st.search)).map(wordTile).join('')}</div>`:settings();let hero=st.page==='home'?`<div class="homehero"><div class="heroeyebrow">SOUND BY SOUND • WORD BY WORD</div><h1>从一个音<br>到一个故事 ✨</h1><p>元音先学短音再长音，辅音单独探索，最后把声音拼在一起。</p><span class="herostar">✦</span><div class="heroletter">a</div><div class="herofoot"><span class="dot"></span> 🔊 选声音 → 🖼️ 看单词 → 📖 读短文</div></div>`:'';let search=st.page==='home'||st.page==='words'?`<div class="searchwrap"><input id="search" class="search" value="${h(st.search)}" placeholder="🔎 搜索 a、ee、cat、海…" aria-label="检索发音或单词"></div>`:'';$('#app').innerHTML=logo()+hero+search+(st.page==='home'?tabs():'')+c+nav()+`<div class="toast" role="status" aria-live="polite"></div>`}
+function startStory(){const p=PASSAGES.find(x=>x.id===st.story);if(!p)return;let i=0;function next(){if(st.page!=='story'||i>=p.lines.length)return;st.highlight=i;render();say(p.lines[i],()=>{i++;next()})}next()}
+document.addEventListener('click',e=>{const el=e.target.closest('[data-action]');if(!el)return;const act=el.dataset.action, k=el.dataset.key;
+ if(['home','words','stories','settings'].includes(act)){go(act);return}
+ if(act==='quiz'){go('quiz');randomQuiz();return}
+ if(act==='category'){st.category=k;st.search='';go('home');return}
+ if(act==='filter'){st.filter=k;save();render();return}
+ if(act==='letter'){go('letter',{letter:k});return}
+ if(act==='sound'){go('sound',{sound:k});return}
+ if(act==='word'){go('word',{word:k});return}
+ if(act==='sample'){pureSample();return}
+ if(act==='wholeword'){say(k);return}
+ if(act==='nextphoneme'){let w=WORD[st.word];st.step=(st.step+1)%(w.parts.length+1);render();return}
+ if(act==='phoneme'){st.step=Number(k);render();toast('当前显示 '+WORD[st.word].parts[st.step].letters+' 的音标；单音素需要专业配音。');return}
+ if(act==='story'){go('story',{story:k});return}
+ if(act==='line'){const p=PASSAGES.find(x=>x.id===st.story);st.highlight=Number(k);render();say(p.lines[st.highlight]);return}
+ if(act==='readall'){startStory();return}
+ if(act==='stop'){window.speechSynthesis?.cancel?.();return}
+ if(act==='test'){say('I see the sea.');return}
+ if(act==='newquiz'){randomQuiz();return}
+ if(act==='quizsample'){let x=S.find(y=>y.id===st.quiz.sound);say(x.words[0]);return}
+ if(act==='choose'){st.choice=k;render();say(k);return}
+ if(act==='done'){let items=[];try{items=JSON.parse(localStorage.getItem('ls_practiced')||'[]')}catch{}if(!items.includes(k))items.push(k);try{localStorage.setItem('ls_practiced',JSON.stringify(items))}catch{}toast('⭐ 已保存：'+k);return}
+ });
+document.addEventListener('input',e=>{if(e.target.id==='search'){st.search=e.target.value;const pos=e.target.selectionStart;render();let n=$('#search');n?.focus();n?.setSelectionRange?.(pos,pos)} if(e.target.id==='speed'){st.speed=+e.target.value;$('#rLabel').textContent=st.speed.toFixed(2)+'×';save()}});
+document.addEventListener('change',e=>{if(e.target.id==='voice'){st.voice=e.target.value;save()}});
+window.addEventListener('pagehide',()=>window.speechSynthesis?.cancel?.());
+render();
+</script><script id="ls-v03-runtime">
+/* Sound-clips originally collected from Wikimedia Commons by Nico-Sanchez/schwa.
+   This demo uses isolated sounds for inspection, not for automated pronunciation scoring.
+   Clips are reused from Wikimedia CC BY-SA 3.0 sources. See in-app credits. */
+const LS_PHONEME_BASE='https://raw.githubusercontent.com/Nico-Sanchez/schwa/main/site/audio/';
+const LS_IPA_CLIPS={'æ':'ae','ɛ':'e','ɪ':'i','ʌ':'uh','ɑ':'aa','ɒ':'o','ʊ':'u','uː':'uu','iː':'ii','b':'b','p':'p','d':'d','t':'t','k':'k','ɡ':'g','g':'g','f':'f','v':'v','s':'s','z':'z','m':'m','n':'n','ŋ':'ng','r':'r','l':'l','h':'h','w':'w','j':'y','ʃ':'sh','ʒ':'zh','tʃ':'ch','dʒ':'dj','θ':'th','ð':'dh','ə':'schwa','ɝ':'er'};
+let lsPlaying=null,lsBlendNonce=0;
+function lsStopAudio(){lsBlendNonce++;if(lsPlaying){try{lsPlaying.pause();lsPlaying.currentTime=0}catch(e){}lsPlaying=null}}
+function lsClipFor(ipa){let parts=(ipa||'').split('+').map(x=>x.replace(/^\/+|\/+$/g,'').trim()).filter(Boolean);let clipKeys=parts.map(x=>LS_IPA_CLIPS[x]);return clipKeys.every(Boolean)?clipKeys:null}
+function lsPlayClip(key){return new Promise(resolve=>{try{let audio=new Audio(LS_PHONEME_BASE+encodeURIComponent(key)+'.mp3');lsPlaying=audio;let settled=false;function done(ok){if(settled)return;settled=true;if(lsPlaying===audio)lsPlaying=null;resolve(ok)}audio.addEventListener('ended',()=>done(true),{once:true});audio.addEventListener('error',()=>done(false),{once:true});let p=audio.play();if(p&&p.catch)p.catch(()=>done(false));setTimeout(()=>done(false),3500)}catch(e){resolve(false)}})}
+async function lsPhoneme(ipa,example=''){lsStopAudio();let token=lsBlendNonce;const keys=lsClipFor(ipa);if(!keys){toast('这个复合音暂无独立录音；可以点整词朗读。');if(example)say(example);return false}for(const key of keys){if(token!==lsBlendNonce)return false;let ok=await lsPlayClip(key);if(!ok){toast('单音素加载失败，请检查网络；仍可听完整单词。');if(example)say(example);return false}}return true}
+async function lsBlendWord(word){lsStopAudio();const t=lsBlendNonce;let x=WORD[word];if(!x)return;let skipped=0;for(let i=0;i<x.parts.length;i++){if(lsBlendNonce!==t)return;st.step=i;render();let part=x.parts[i];let keys=lsClipFor(part.ipa);if(!keys){skipped++;continue}for(let key of keys){if(lsBlendNonce!==t)return;let ok=await lsPlayClip(key);if(!ok){skipped++;break}}}if(lsBlendNonce!==t)return;st.step=x.parts.length;render();if(skipped)toast('部分复合音暂无独立录音，接下来听整个单词');say(x.id)}
+const lsOriginalGo=go;go=function(page,update={}){lsStopAudio();lsOriginalGo(page,update)};
+const lsOriginalWordPage=wordPage;wordPage=function(){let base=lsOriginalWordPage();base=base.replace('<div class="wordaction">','<div class="wordaction"><button class="btn blend" data-action="blend">🎧 连续合音</button>');base=base.replace(/普通英语语音只读整词或句子；逐音按钮展示目标音素，\*\*不把单独字母读成字母名称\*\*。正式逐音语音需要经审核的独立录音。/,'点每个音块，可听独立音素录音（已支持的声音）。「连续合音」依次播放单音，然后播放整词。部分双元音和特殊读音暂用整词示范，不用字母名称冒充音素。');return base};
+const lsOriginalSoundPage=soundPage;soundPage=function(){return lsOriginalSoundPage().replace('🔊 听例词示范','🔊 听这个发音').replace('独立音素的专业录音仍在接入；目前示范播放该音的完整例词，不把字母名称冒充音素。','优先尝试音素示范录音；复合音暂无录音时播放完整例词，绝不把字母名称当音素。')};
+pureSample=function(){const a=S.find(x=>x.id===st.sound);if(!a)return;lsPhoneme(a.ipa,a.words?.[0]||'')};
+const lsOriginalSettings=settings;settings=function(){return lsOriginalSettings().replace('单音素经过审核的专业配音尚未接入；没有把字母名称当成音素。','已接入部分 Wikimedia Commons 独立音素录音。其余音素尚待专业配音；音素示范并非儿童口音测评。').replace('</div></div>`','</div></div>`')+`<div class="pagebox"><b>🎧 音频来源与版权</b><p class="micro">独立音素来自 Wikimedia Commons（以 CC BY-SA 3.0 等开放许可发布），通过 <a href="https://github.com/Nico-Sanchez/schwa" target="_blank" rel="noopener noreferrer">schwa 英语音素项目</a> 提供的文件加载。保留来源及原作者署名信息，具体逐音频授权请查看该项目 <a href="https://github.com/Nico-Sanchez/schwa/blob/main/src/commons.json" target="_blank" rel="noopener noreferrer">来源清单</a>。这是语言学的孤立音示范，不是出版社的录音。整词和短文仍由设备英语声线朗读。</p></div>`};
+// iOS Safari may provide no enumerated voices until user gestures. Fall back to language-based TTS.
+say=function(txt,cb){if(!('speechSynthesis' in window)){toast('当前设备没有朗读功能');return}try{getVoices();let voice=voices.find(x=>x.voiceURI===st.voice)||voices.find(x=>/samantha|ava|serena|karen|victoria|jenny|aria/i.test(x.name))||voices.find(x=>x.lang==='en-US')||voices[0];speechSynthesis.cancel();let u=new SpeechSynthesisUtterance(txt);u.lang=voice?.lang||'en-US';if(voice)u.voice=voice;u.rate=st.speed||.95;u.pitch=1;u.onend=()=>cb?.();u.onerror=()=>toast('整词发音失败，请检查 Safari 的语音设置');speechSynthesis.speak(u)}catch(e){toast('语音播放不可用')}};
+// Intercept only phoneme-related gestures before the original handler.
+document.addEventListener('click',e=>{const button=e.target.closest('[data-action]');if(!button)return;let action=button.dataset.action;if(!['phoneme','nextphoneme','blend'].includes(action))return;e.preventDefault();e.stopImmediatePropagation();const x=WORD[st.word];if(!x)return;if(action==='blend'){lsBlendWord(x.id);return}if(action==='phoneme')st.step=+button.dataset.key;else st.step=(st.step+1)%(x.parts.length+1);render();if(st.step<x.parts.length){lsPhoneme(x.parts[st.step].ipa,x.id)}else{say(x.id)}} ,true);
+// Expose a small version stamp for basic verification.
+window.LITTLE_STEPS_VERSION='0.3-mobile';
+</script></body></html>
